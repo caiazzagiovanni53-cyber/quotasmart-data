@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:28:55.082Z",
+  "updatedAt": "2026-12-13T11:52:51.261Z",
   "totalEvents": 60,
   "events": [
     {
@@ -12,13 +12,13 @@
       "commenceTime": "2026-12-13T11:30:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 3.38,
-        "draw": 3.55,
-        "away": 2.23,
-        "selected": 3.55
+        "home": 1.95,
+        "draw": 3.54,
+        "away": 3.93,
+        "selected": 3.93
       },
-      "estimatedProb": 45,
-      "edgePct": 59.8,
+      "estimatedProb": 50.3,
+      "edgePct": 97.7,
       "riskLevel": "Basso"
     },
     {
@@ -32,12 +32,12 @@
       "bookmaker": "Pinnacle",
       "odds": {
         "home": 1.29,
-        "draw": 6.15,
-        "away": 10.33,
-        "selected": 10.33
+        "draw": 6.14,
+        "away": 10.38,
+        "selected": 10.38
       },
       "estimatedProb": 77.2,
-      "edgePct": 697.2,
+      "edgePct": 701.2,
       "riskLevel": "Basso"
     },
     {
@@ -50,13 +50,13 @@
       "commenceTime": "2026-12-13T17:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 5.3,
-        "draw": 3.87,
+        "home": 5.33,
+        "draw": 3.86,
         "away": 1.71,
-        "selected": 5.3
+        "selected": 5.33
       },
       "estimatedProb": 58.4,
-      "edgePct": 209.4,
+      "edgePct": 211.2,
       "riskLevel": "Basso"
     },
     {
@@ -69,13 +69,13 @@
       "commenceTime": "2026-12-13T19:45:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 2.23,
-        "draw": 3.48,
-        "away": 3.46,
-        "selected": 3.48
+        "home": 2.2,
+        "draw": 3.52,
+        "away": 3.48,
+        "selected": 3.52
       },
-      "estimatedProb": 45.1,
-      "edgePct": 56.8,
+      "estimatedProb": 45.6,
+      "edgePct": 60.6,
       "riskLevel": "Basso"
     },
     {
@@ -203,12 +203,12 @@
       "bookmaker": "Pinnacle",
       "odds": {
         "home": 1.68,
-        "draw": 4.14,
-        "away": 5.19,
-        "selected": 5.19
+        "draw": 4.12,
+        "away": 5.14,
+        "selected": 5.14
       },
-      "estimatedProb": 59.6,
-      "edgePct": 209.1,
+      "estimatedProb": 59.4,
+      "edgePct": 205.2,
       "riskLevel": "Basso"
     },
     {
@@ -222,12 +222,12 @@
       "bookmaker": "Pinnacle",
       "odds": {
         "home": 1.79,
-        "draw": 3.83,
-        "away": 4.72,
-        "selected": 4.72
+        "draw": 3.84,
+        "away": 4.74,
+        "selected": 4.74
       },
-      "estimatedProb": 55.8,
-      "edgePct": 163.3,
+      "estimatedProb": 55.9,
+      "edgePct": 164.8,
       "riskLevel": "Basso"
     },
     {
@@ -905,13 +905,13 @@
       "commenceTime": "2026-12-13T23:10:00Z",
       "bookmaker": "Marathon Bet",
       "odds": {
-        "home": 2.19,
+        "home": 2.18,
         "draw": 4.25,
-        "away": 2.82,
+        "away": 2.84,
         "selected": 4.25
       },
-      "estimatedProb": 44.9,
-      "edgePct": 91,
+      "estimatedProb": 45.2,
+      "edgePct": 91.9,
       "riskLevel": "Basso"
     },
     {
