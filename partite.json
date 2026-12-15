@@ -1,45 +1,7 @@
 {
-  "updatedAt": "2026-12-14T09:00:33.583Z",
-  "totalEvents": 65,
+  "updatedAt": "2026-12-15T08:29:49.831Z",
+  "totalEvents": 62,
   "events": [
-    {
-      "id": "782e788027c3b83404872cc28710d661",
-      "sport": "Calcio",
-      "league": "Serie A",
-      "homeTeam": "Atalanta BC",
-      "awayTeam": "Genoa",
-      "match": "Atalanta BC vs Genoa",
-      "commenceTime": "2026-12-14T17:30:00Z",
-      "bookmaker": "Pinnacle",
-      "odds": {
-        "home": 1.85,
-        "draw": 3.91,
-        "away": 4.24,
-        "selected": 4.24
-      },
-      "estimatedProb": 53.9,
-      "edgePct": 128.7,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "69e8360e54f526b39c6a48eb5082592d",
-      "sport": "Calcio",
-      "league": "Serie A",
-      "homeTeam": "Juventus",
-      "awayTeam": "Monza",
-      "match": "Juventus vs Monza",
-      "commenceTime": "2026-12-14T19:45:00Z",
-      "bookmaker": "Pinnacle",
-      "odds": {
-        "home": 1.39,
-        "draw": 5.09,
-        "away": 8.36,
-        "selected": 8.36
-      },
-      "estimatedProb": 71.6,
-      "edgePct": 498.2,
-      "riskLevel": "Basso"
-    },
     {
       "id": "a59c135ff20f24b122d68dc19653f8b5",
       "sport": "Calcio",
@@ -48,15 +10,15 @@
       "awayTeam": "Lazio",
       "match": "Frosinone vs Lazio",
       "commenceTime": "2026-12-18T17:30:00Z",
-      "bookmaker": "Coolbet",
+      "bookmaker": "Unibet (FR)",
       "odds": {
-        "home": 2.9,
-        "draw": 3.85,
-        "away": 2.2,
-        "selected": 3.85
+        "home": 2.75,
+        "draw": 3.7,
+        "away": 2.1,
+        "selected": 3.7
       },
       "estimatedProb": 44.2,
-      "edgePct": 70.2,
+      "edgePct": 63.5,
       "riskLevel": "Basso"
     },
     {
@@ -67,15 +29,15 @@
       "awayTeam": "Inter Milan",
       "match": "Lecce vs Inter Milan",
       "commenceTime": "2026-12-18T19:45:00Z",
-      "bookmaker": "Coolbet",
+      "bookmaker": "Unibet (FR)",
       "odds": {
-        "home": 8.75,
-        "draw": 6,
-        "away": 1.29,
-        "selected": 8.75
+        "home": 7.7,
+        "draw": 5.5,
+        "away": 1.25,
+        "selected": 7.7
       },
-      "estimatedProb": 75.6,
-      "edgePct": 561.5,
+      "estimatedProb": 74.1,
+      "edgePct": 470.7,
       "riskLevel": "Basso"
     },
     {
@@ -86,15 +48,15 @@
       "awayTeam": "Parma",
       "match": "Sassuolo vs Parma",
       "commenceTime": "2026-12-19T14:00:00Z",
-      "bookmaker": "Coolbet",
+      "bookmaker": "Unibet (FR)",
       "odds": {
-        "home": 1.78,
-        "draw": 3.75,
-        "away": 4.3,
-        "selected": 4.3
+        "home": 1.75,
+        "draw": 3.5,
+        "away": 4,
+        "selected": 4
       },
-      "estimatedProb": 54.5,
-      "edgePct": 134.5,
+      "estimatedProb": 53.2,
+      "edgePct": 112.6,
       "riskLevel": "Basso"
     },
     {
@@ -105,15 +67,15 @@
       "awayTeam": "Como",
       "match": "AC Milan vs Como",
       "commenceTime": "2026-12-19T17:00:00Z",
-      "bookmaker": "Coolbet",
+      "bookmaker": "Unibet (FR)",
       "odds": {
-        "home": 2.55,
-        "draw": 3.5,
-        "away": 2.6,
-        "selected": 3.5
+        "home": 2.35,
+        "draw": 3.3,
+        "away": 2.55,
+        "selected": 3.3
       },
-      "estimatedProb": 38,
-      "edgePct": 33.1,
+      "estimatedProb": 39.1,
+      "edgePct": 29.1,
       "riskLevel": "Basso"
     },
     {
@@ -126,13 +88,13 @@
       "commenceTime": "2026-12-19T19:45:00Z",
       "bookmaker": "Unibet (FR)",
       "odds": {
-        "home": 1.92,
-        "draw": 3.3,
-        "away": 3.3,
-        "selected": 3.3
+        "home": 1.82,
+        "draw": 3.5,
+        "away": 3.7,
+        "selected": 3.7
       },
-      "estimatedProb": 47.6,
-      "edgePct": 57.1,
+      "estimatedProb": 51.2,
+      "edgePct": 89.4,
       "riskLevel": "Basso"
     },
     {
@@ -146,12 +108,12 @@
       "bookmaker": "Pinnacle",
       "odds": {
         "home": 2.36,
-        "draw": 3.34,
-        "away": 3.2,
-        "selected": 3.34
+        "draw": 3.38,
+        "away": 3.23,
+        "selected": 3.38
       },
-      "estimatedProb": 42.1,
-      "edgePct": 40.8,
+      "estimatedProb": 42.4,
+      "edgePct": 43.3,
       "riskLevel": "Basso"
     },
     {
@@ -164,13 +126,13 @@
       "commenceTime": "2026-12-20T14:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 2.06,
-        "draw": 3.16,
-        "away": 4.26,
-        "selected": 4.26
+        "home": 2,
+        "draw": 3.25,
+        "away": 4.48,
+        "selected": 4.48
       },
-      "estimatedProb": 48.2,
-      "edgePct": 105.5,
+      "estimatedProb": 50,
+      "edgePct": 123.8,
       "riskLevel": "Basso"
     },
     {
@@ -183,32 +145,51 @@
       "commenceTime": "2026-12-20T14:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 2.23,
-        "draw": 3.51,
-        "away": 3.3,
-        "selected": 3.51
+        "home": 2.29,
+        "draw": 3.5,
+        "away": 3.25,
+        "selected": 3.5
       },
-      "estimatedProb": 44.6,
-      "edgePct": 56.4,
+      "estimatedProb": 43.7,
+      "edgePct": 52.8,
       "riskLevel": "Basso"
     },
     {
-      "id": "3687b7421ae896a7d4f204ac3a424207",
+      "id": "2876473402d898662157c4c2fbf7a033",
       "sport": "Calcio",
-      "league": "Premier League",
-      "homeTeam": "Hull City",
-      "awayTeam": "Tottenham Hotspur",
-      "match": "Hull City vs Tottenham Hotspur",
-      "commenceTime": "2026-12-14T20:00:00Z",
+      "league": "Serie A",
+      "homeTeam": "Genoa",
+      "awayTeam": "Udinese",
+      "match": "Genoa vs Udinese",
+      "commenceTime": "2026-12-20T17:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 4.37,
-        "draw": 3.69,
-        "away": 1.88,
-        "selected": 4.37
+        "home": 2.27,
+        "draw": 3.29,
+        "away": 3.5,
+        "selected": 3.5
       },
-      "estimatedProb": 53.1,
-      "edgePct": 132.1,
+      "estimatedProb": 44,
+      "edgePct": 54.2,
+      "riskLevel": "Basso"
+    },
+    {
+      "id": "552b63b2a82982737926242c050629ef",
+      "sport": "Calcio",
+      "league": "Serie A",
+      "homeTeam": "Atalanta BC",
+      "awayTeam": "Napoli",
+      "match": "Atalanta BC vs Napoli",
+      "commenceTime": "2026-12-20T19:45:00Z",
+      "bookmaker": "Pinnacle",
+      "odds": {
+        "home": 2.75,
+        "draw": 4.02,
+        "away": 2.39,
+        "selected": 4.02
+      },
+      "estimatedProb": 41.8,
+      "edgePct": 68.1,
       "riskLevel": "Basso"
     },
     {
@@ -259,13 +240,13 @@
       "commenceTime": "2026-12-19T15:00:00Z",
       "bookmaker": "1xBet",
       "odds": {
-        "home": 1.93,
-        "draw": 3.73,
-        "away": 4.36,
-        "selected": 4.36
+        "home": 1.87,
+        "draw": 3.78,
+        "away": 4.62,
+        "selected": 4.62
       },
-      "estimatedProb": 52.5,
-      "edgePct": 129.1,
+      "estimatedProb": 54.2,
+      "edgePct": 150.5,
       "riskLevel": "Basso"
     },
     {
@@ -278,13 +259,13 @@
       "commenceTime": "2026-12-19T15:00:00Z",
       "bookmaker": "888sport",
       "odds": {
-        "home": 1.18,
-        "draw": 7,
-        "away": 12,
-        "selected": 12
+        "home": 1.22,
+        "draw": 6.5,
+        "away": 10,
+        "selected": 10
       },
-      "estimatedProb": 81.3,
-      "edgePct": 875.6,
+      "estimatedProb": 78.6,
+      "edgePct": 686.4,
       "riskLevel": "Basso"
     },
     {
@@ -297,13 +278,13 @@
       "commenceTime": "2026-12-19T17:30:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 1.97,
-        "draw": 3.9,
-        "away": 3.73,
-        "selected": 3.9
+        "home": 1.91,
+        "draw": 3.99,
+        "away": 3.88,
+        "selected": 3.99
       },
-      "estimatedProb": 50.7,
-      "edgePct": 97.6,
+      "estimatedProb": 52.3,
+      "edgePct": 108.5,
       "riskLevel": "Basso"
     },
     {
@@ -316,13 +297,13 @@
       "commenceTime": "2026-12-20T14:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 1.32,
-        "draw": 5.68,
-        "away": 9.17,
-        "selected": 9.17
+        "home": 1.33,
+        "draw": 5.74,
+        "away": 9.32,
+        "selected": 9.32
       },
-      "estimatedProb": 74.8,
-      "edgePct": 586.2,
+      "estimatedProb": 74.9,
+      "edgePct": 598.5,
       "riskLevel": "Basso"
     },
     {
@@ -336,12 +317,12 @@
       "bookmaker": "Pinnacle",
       "odds": {
         "home": 2.35,
-        "draw": 3.42,
-        "away": 3.15,
-        "selected": 3.42
+        "draw": 3.41,
+        "away": 3.21,
+        "selected": 3.41
       },
-      "estimatedProb": 42.3,
-      "edgePct": 44.8,
+      "estimatedProb": 42.5,
+      "edgePct": 45.1,
       "riskLevel": "Basso"
     },
     {
@@ -354,13 +335,13 @@
       "commenceTime": "2026-12-20T14:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 2.17,
-        "draw": 3.37,
-        "away": 3.58,
-        "selected": 3.58
+        "home": 2.14,
+        "draw": 3.43,
+        "away": 3.67,
+        "selected": 3.67
       },
-      "estimatedProb": 45.8,
-      "edgePct": 63.9,
+      "estimatedProb": 46.7,
+      "edgePct": 71.3,
       "riskLevel": "Basso"
     },
     {
@@ -373,13 +354,32 @@
       "commenceTime": "2026-12-20T16:30:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 1.36,
-        "draw": 5.46,
-        "away": 7.99,
-        "selected": 7.99
+        "home": 1.37,
+        "draw": 5.52,
+        "away": 8.06,
+        "selected": 8.06
       },
       "estimatedProb": 72.6,
-      "edgePct": 479.8,
+      "edgePct": 485.4,
+      "riskLevel": "Basso"
+    },
+    {
+      "id": "99bda48fd8bed04e7157ac15a1b50a9a",
+      "sport": "Calcio",
+      "league": "Premier League",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Aston Villa",
+      "match": "Chelsea vs Aston Villa",
+      "commenceTime": "2026-12-21T20:00:00Z",
+      "bookmaker": "Pinnacle",
+      "odds": {
+        "home": 2.03,
+        "draw": 3.88,
+        "away": 3.48,
+        "selected": 3.88
+      },
+      "estimatedProb": 48.9,
+      "edgePct": 89.7,
       "riskLevel": "Basso"
     },
     {
@@ -506,13 +506,13 @@
       "commenceTime": "2027-01-19T20:00:00Z",
       "bookmaker": "Winamax (DE)",
       "odds": {
-        "home": 1.09,
-        "draw": 10.5,
-        "away": 14.5,
-        "selected": 14.5
+        "home": 1.08,
+        "draw": 10,
+        "away": 11,
+        "selected": 11
       },
-      "estimatedProb": 87.4,
-      "edgePct": 1166.8,
+      "estimatedProb": 85.4,
+      "edgePct": 839.3,
       "riskLevel": "Basso"
     },
     {
@@ -573,212 +573,41 @@
       "riskLevel": "Basso"
     },
     {
-      "id": "f4d948ed327d7ce30cc713731b47fee0",
+      "id": "e57194a2289b9f9bbc6466242a468a0b",
       "sport": "Basket",
       "league": "NBA",
-      "homeTeam": "Detroit Pistons",
-      "awayTeam": "Brooklyn Nets",
-      "match": "Detroit Pistons vs Brooklyn Nets",
-      "commenceTime": "2026-12-15T00:10:00Z",
+      "homeTeam": "Cleveland Cavaliers",
+      "awayTeam": "San Antonio Spurs",
+      "match": "Cleveland Cavaliers vs San Antonio Spurs",
+      "commenceTime": "2026-12-16T01:11:00Z",
       "bookmaker": "Betfair",
       "odds": {
-        "home": 1.35,
+        "home": 2.68,
         "draw": null,
-        "away": 3.8,
-        "selected": 3.8
+        "away": 1.57,
+        "selected": 2.68
       },
-      "estimatedProb": 76,
-      "edgePct": 188.8,
+      "estimatedProb": 65,
+      "edgePct": 74.1,
       "riskLevel": "Basso"
     },
     {
-      "id": "a3ab4b705b9367f188a0e2d2d6f99258",
+      "id": "bade1318616ed803656414ff90a37fb5",
       "sport": "Basket",
       "league": "NBA",
-      "homeTeam": "Charlotte Hornets",
-      "awayTeam": "Toronto Raptors",
-      "match": "Charlotte Hornets vs Toronto Raptors",
-      "commenceTime": "2026-12-15T00:10:00Z",
-      "bookmaker": "Betfair",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "Denver Nuggets",
+      "match": "Portland Trail Blazers vs Denver Nuggets",
+      "commenceTime": "2026-12-16T04:10:00Z",
+      "bookmaker": "Unibet (FR)",
       "odds": {
-        "home": 2.06,
+        "home": 2,
         "draw": null,
-        "away": 1.93,
-        "selected": 2.06
+        "away": 1.75,
+        "selected": 2
       },
-      "estimatedProb": 53.2,
-      "edgePct": 9.5,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "8c46b2e825f00219fbdec92b9216d252",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Orlando Magic",
-      "awayTeam": "Philadelphia 76ers",
-      "match": "Orlando Magic vs Philadelphia 76ers",
-      "commenceTime": "2026-12-15T00:10:00Z",
-      "bookmaker": "888sport",
-      "odds": {
-        "home": 2.15,
-        "draw": null,
-        "away": 1.7,
-        "selected": 2.15
-      },
-      "estimatedProb": 57.5,
-      "edgePct": 23.7,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "d046e964a12354295244efb4fedeff55",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "Washington Wizards",
-      "match": "Boston Celtics vs Washington Wizards",
-      "commenceTime": "2026-12-15T00:40:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 1.26,
-        "draw": null,
-        "away": 4.5,
-        "selected": 4.5
-      },
-      "estimatedProb": 80.5,
-      "edgePct": 262.1,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "c4840ea749393e514e5c22fa27b3ee75",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Miami Heat",
-      "match": "Chicago Bulls vs Miami Heat",
-      "commenceTime": "2026-12-15T01:10:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 3.55,
-        "draw": null,
-        "away": 1.37,
-        "selected": 3.55
-      },
-      "estimatedProb": 74.3,
-      "edgePct": 163.8,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "c1a10c3775ac149135effcb2e95d48e8",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "Milwaukee Bucks",
-      "match": "Dallas Mavericks vs Milwaukee Bucks",
-      "commenceTime": "2026-12-15T01:10:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 1.39,
-        "draw": null,
-        "away": 3.45,
-        "selected": 3.45
-      },
-      "estimatedProb": 73.4,
-      "edgePct": 153.3,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "288428111619a0d62ffbfe45224bf9f9",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Memphis Grizzlies",
-      "awayTeam": "Golden State Warriors",
-      "match": "Memphis Grizzlies vs Golden State Warriors",
-      "commenceTime": "2026-12-15T01:10:00Z",
-      "bookmaker": "1xBet",
-      "odds": {
-        "home": 2.03,
-        "draw": null,
-        "away": 1.84,
-        "selected": 2.03
-      },
-      "estimatedProb": 54,
-      "edgePct": 9.7,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "ed41f375a2f17a48806f9238016f5ff9",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Houston Rockets",
-      "awayTeam": "New York Knicks",
-      "match": "Houston Rockets vs New York Knicks",
-      "commenceTime": "2026-12-15T01:40:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 1.63,
-        "draw": null,
-        "away": 2.52,
-        "selected": 2.52
-      },
-      "estimatedProb": 62.5,
-      "edgePct": 57.6,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "18b48d840f42cf5c005542fcfa5aa5d3",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "Atlanta Hawks",
-      "match": "Phoenix Suns vs Atlanta Hawks",
-      "commenceTime": "2026-12-15T02:10:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 1.81,
-        "draw": null,
-        "away": 2.2,
-        "selected": 2.2
-      },
-      "estimatedProb": 56.5,
-      "edgePct": 24.3,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "522e09623b9c203304b3d3d82d727fd4",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Utah Jazz",
-      "awayTeam": "Minnesota Timberwolves",
-      "match": "Utah Jazz vs Minnesota Timberwolves",
-      "commenceTime": "2026-12-15T02:10:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 2.72,
-        "draw": null,
-        "away": 1.56,
-        "selected": 2.72
-      },
-      "estimatedProb": 65.5,
-      "edgePct": 78,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "690e2ee2ed5f0875f7cbaecdc51373f5",
-      "sport": "Football USA",
-      "league": "NFL",
-      "homeTeam": "Jacksonville Jaguars",
-      "awayTeam": "Pittsburgh Steelers",
-      "match": "Jacksonville Jaguars vs Pittsburgh Steelers",
-      "commenceTime": "2026-12-15T01:15:00Z",
-      "bookmaker": "Coolbet",
-      "odds": {
-        "home": 1.35,
-        "draw": null,
-        "away": 3.35,
-        "selected": 3.35
-      },
-      "estimatedProb": 73.4,
-      "edgePct": 145.9,
+      "estimatedProb": 54.9,
+      "edgePct": 9.9,
       "riskLevel": "Basso"
     },
     {
@@ -791,13 +620,13 @@
       "commenceTime": "2026-12-18T01:15:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 5.75,
+        "home": 5,
         "draw": null,
-        "away": 1.1,
-        "selected": 5.75
+        "away": 1.13,
+        "selected": 5
       },
-      "estimatedProb": 86.5,
-      "edgePct": 397.1,
+      "estimatedProb": 84,
+      "edgePct": 320.1,
       "riskLevel": "Basso"
     },
     {
@@ -810,13 +639,13 @@
       "commenceTime": "2026-12-19T22:00:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 4.6,
+        "home": 6,
         "draw": null,
-        "away": 1.16,
-        "selected": 4.6
+        "away": 1.1,
+        "selected": 6
       },
-      "estimatedProb": 82.3,
-      "edgePct": 278.4,
+      "estimatedProb": 87,
+      "edgePct": 422.3,
       "riskLevel": "Basso"
     },
     {
@@ -829,13 +658,13 @@
       "commenceTime": "2026-12-20T01:20:00Z",
       "bookmaker": "Nordic Bet",
       "odds": {
-        "home": 1.7,
+        "home": 1.68,
         "draw": null,
-        "away": 2.15,
-        "selected": 2.15
+        "away": 2.18,
+        "selected": 2.18
       },
-      "estimatedProb": 57.5,
-      "edgePct": 23.7,
+      "estimatedProb": 58.2,
+      "edgePct": 26.8,
       "riskLevel": "Basso"
     },
     {
@@ -848,13 +677,13 @@
       "commenceTime": "2026-12-20T18:00:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 1.35,
+        "home": 1.38,
         "draw": null,
-        "away": 2.95,
-        "selected": 2.95
+        "away": 2.8,
+        "selected": 2.8
       },
-      "estimatedProb": 70.7,
-      "edgePct": 108.5,
+      "estimatedProb": 69,
+      "edgePct": 93.2,
       "riskLevel": "Basso"
     },
     {
@@ -865,15 +694,15 @@
       "awayTeam": "Baltimore Ravens",
       "match": "Pittsburgh Steelers vs Baltimore Ravens",
       "commenceTime": "2026-12-20T18:00:00Z",
-      "bookmaker": "Betclic (FR)",
+      "bookmaker": "Unibet (FR)",
       "odds": {
-        "home": 1.58,
+        "home": 1.51,
         "draw": null,
-        "away": 2.25,
-        "selected": 2.25
+        "away": 1.89,
+        "selected": 1.89
       },
-      "estimatedProb": 60.5,
-      "edgePct": 36.1,
+      "estimatedProb": 57.3,
+      "edgePct": 8.2,
       "riskLevel": "Basso"
     },
     {
@@ -886,13 +715,13 @@
       "commenceTime": "2026-12-20T18:00:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 2.45,
+        "home": 2.5,
         "draw": null,
         "away": 1.48,
-        "selected": 2.45
+        "selected": 2.5
       },
-      "estimatedProb": 64.2,
-      "edgePct": 57.3,
+      "estimatedProb": 64.7,
+      "edgePct": 61.7,
       "riskLevel": "Basso"
     },
     {
@@ -905,13 +734,13 @@
       "commenceTime": "2026-12-20T18:00:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 1.65,
+        "home": 1.62,
         "draw": null,
         "away": 2.15,
         "selected": 2.15
       },
-      "estimatedProb": 58.3,
-      "edgePct": 25.3,
+      "estimatedProb": 58.7,
+      "edgePct": 26.3,
       "riskLevel": "Basso"
     },
     {
@@ -924,13 +753,13 @@
       "commenceTime": "2026-12-20T18:00:00Z",
       "bookmaker": "Nordic Bet",
       "odds": {
-        "home": 1.08,
+        "home": 1.09,
         "draw": null,
-        "away": 7.98,
-        "selected": 7.98
+        "away": 7.48,
+        "selected": 7.48
       },
-      "estimatedProb": 90.7,
-      "edgePct": 624,
+      "estimatedProb": 89.9,
+      "edgePct": 572.4,
       "riskLevel": "Basso"
     },
     {
@@ -943,298 +772,412 @@
       "commenceTime": "2026-12-20T18:00:00Z",
       "bookmaker": "Unibet (FR)",
       "odds": {
-        "home": 1.94,
+        "home": 1.63,
         "draw": null,
-        "away": 1.48,
-        "selected": 1.94
+        "away": 1.74,
+        "selected": 1.74
       },
-      "estimatedProb": 58.4,
-      "edgePct": 13.3,
-      "riskLevel": "Basso"
+      "estimatedProb": 53.2,
+      "edgePct": -7.5,
+      "riskLevel": "Alto"
     },
     {
-      "id": "ab2c2eacc35e29d9a522b0a69d0a8f3b",
-      "sport": "Hockey",
-      "league": "NHL",
-      "homeTeam": "Ottawa Senators",
-      "awayTeam": "Buffalo Sabres",
-      "match": "Ottawa Senators vs Buffalo Sabres",
-      "commenceTime": "2026-12-14T19:10:00Z",
-      "bookmaker": "1xBet",
+      "id": "3b696c07ff6a1ef461d023a73db17584",
+      "sport": "Football USA",
+      "league": "NFL",
+      "homeTeam": "Tennessee Titans",
+      "awayTeam": "Indianapolis Colts",
+      "match": "Tennessee Titans vs Indianapolis Colts",
+      "commenceTime": "2026-12-20T18:00:00Z",
+      "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 1.98,
-        "draw": 4.33,
-        "away": 3.38,
-        "selected": 4.33
+        "home": 1.82,
+        "draw": null,
+        "away": 1.88,
+        "selected": 1.88
       },
-      "estimatedProb": 50.4,
-      "edgePct": 118.3,
-      "riskLevel": "Basso"
+      "estimatedProb": 52.3,
+      "edgePct": -1.6,
+      "riskLevel": "Alto"
     },
     {
-      "id": "c4649c4ee56efffa22f0aad2beac71dc",
+      "id": "30aea35d6ace20c82f0fea822bb8f3c6",
       "sport": "Hockey",
       "league": "NHL",
-      "homeTeam": "Philadelphia Flyers",
+      "homeTeam": "Boston Bruins",
       "awayTeam": "Florida Panthers",
-      "match": "Philadelphia Flyers vs Florida Panthers",
-      "commenceTime": "2026-12-15T00:10:00Z",
+      "match": "Boston Bruins vs Florida Panthers",
+      "commenceTime": "2026-12-16T00:10:00Z",
       "bookmaker": "1xBet",
       "odds": {
-        "home": 2.88,
-        "draw": 4.18,
-        "away": 2.25,
-        "selected": 4.18
+        "home": 2.46,
+        "draw": 4.29,
+        "away": 2.55,
+        "selected": 4.29
       },
-      "estimatedProb": 44.4,
-      "edgePct": 85.6,
+      "estimatedProb": 40.6,
+      "edgePct": 74.1,
       "riskLevel": "Basso"
     },
     {
-      "id": "c7ed911153c1c0493da9e34be3a3e19e",
+      "id": "18590d9ee1c5a859dfbbdd91312f400b",
       "sport": "Hockey",
       "league": "NHL",
-      "homeTeam": "Montréal Canadiens",
-      "awayTeam": "Edmonton Oilers",
-      "match": "Montréal Canadiens vs Edmonton Oilers",
-      "commenceTime": "2026-12-15T00:40:00Z",
+      "homeTeam": "Buffalo Sabres",
+      "awayTeam": "Calgary Flames",
+      "match": "Buffalo Sabres vs Calgary Flames",
+      "commenceTime": "2026-12-16T00:10:00Z",
       "bookmaker": "1xBet",
       "odds": {
-        "home": 2.45,
-        "draw": 4.23,
-        "away": 2.59,
-        "selected": 4.23
+        "home": 2.12,
+        "draw": 4.34,
+        "away": 3.03,
+        "selected": 4.34
       },
-      "estimatedProb": 40.8,
-      "edgePct": 72.5,
+      "estimatedProb": 47.1,
+      "edgePct": 104.3,
       "riskLevel": "Basso"
     },
     {
-      "id": "bd20d3f4bacbceffcebb8afae3e454b3",
+      "id": "604c77befce2ad3d059baeb4e53a3f6a",
       "sport": "Hockey",
       "league": "NHL",
-      "homeTeam": "Colorado Avalanche",
-      "awayTeam": "Utah Mammoth",
-      "match": "Colorado Avalanche vs Utah Mammoth",
-      "commenceTime": "2026-12-15T02:10:00Z",
-      "bookmaker": "1xBet",
+      "homeTeam": "Columbus Blue Jackets",
+      "awayTeam": "Carolina Hurricanes",
+      "match": "Columbus Blue Jackets vs Carolina Hurricanes",
+      "commenceTime": "2026-12-16T00:10:00Z",
+      "bookmaker": "Marathon Bet",
       "odds": {
-        "home": 2.11,
-        "draw": 4.42,
-        "away": 3.02,
-        "selected": 4.42
+        "home": 4.3,
+        "draw": 4.6,
+        "away": 1.66,
+        "selected": 4.6
       },
-      "estimatedProb": 47.3,
-      "edgePct": 109.2,
+      "estimatedProb": 59,
+      "edgePct": 171.2,
       "riskLevel": "Basso"
     },
     {
-      "id": "7ba233f382e63016355e276684b26426",
+      "id": "163f3d9c74e7bf5c3fdb08bbd93ce315",
       "sport": "Hockey",
       "league": "NHL",
-      "homeTeam": "San Jose Sharks",
-      "awayTeam": "Vancouver Canucks",
-      "match": "San Jose Sharks vs Vancouver Canucks",
-      "commenceTime": "2026-12-15T03:10:00Z",
-      "bookmaker": "1xBet",
-      "odds": {
-        "home": 1.8,
-        "draw": 4.7,
-        "away": 3.83,
-        "selected": 4.7
-      },
-      "estimatedProb": 55.6,
-      "edgePct": 161.3,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "c0d24eeb24d69c7f938f38f857924c72",
-      "sport": "MMA",
-      "league": "UFC / MMA",
-      "homeTeam": "Justin Gaethje",
-      "awayTeam": "Ilia Topuria",
-      "match": "Justin Gaethje vs Ilia Topuria",
-      "commenceTime": "2026-12-31T05:00:00Z",
+      "homeTeam": "New Jersey Devils",
+      "awayTeam": "New York Rangers",
+      "match": "New Jersey Devils vs New York Rangers",
+      "commenceTime": "2026-12-16T00:10:00Z",
       "bookmaker": "BetOnline.ag",
       "odds": {
-        "home": 3.1,
+        "home": 1.44,
         "draw": null,
-        "away": 1.4,
-        "selected": 3.1
+        "away": 2.95,
+        "selected": 2.95
       },
-      "estimatedProb": 71,
-      "edgePct": 120,
+      "estimatedProb": 69.2,
+      "edgePct": 104.2,
       "riskLevel": "Basso"
     },
     {
-      "id": "944dd8a4945ba0df2c4370de73387c5d",
-      "sport": "MMA",
-      "league": "UFC / MMA",
-      "homeTeam": "Conor McGregor",
-      "awayTeam": "Jorge Masvidal",
-      "match": "Conor McGregor vs Jorge Masvidal",
-      "commenceTime": "2026-12-31T17:00:00Z",
+      "id": "9374d22f89ae34b8218d8c85399c96bf",
+      "sport": "Hockey",
+      "league": "NHL",
+      "homeTeam": "Pittsburgh Penguins",
+      "awayTeam": "Tampa Bay Lightning",
+      "match": "Pittsburgh Penguins vs Tampa Bay Lightning",
+      "commenceTime": "2026-12-16T00:10:00Z",
+      "bookmaker": "Marathon Bet",
+      "odds": {
+        "home": 2.76,
+        "draw": 4.25,
+        "away": 2.2,
+        "selected": 4.25
+      },
+      "estimatedProb": 44.5,
+      "edgePct": 89.1,
+      "riskLevel": "Basso"
+    },
+    {
+      "id": "6a4e48c120817203a59cedb74fbf37ff",
+      "sport": "Hockey",
+      "league": "NHL",
+      "homeTeam": "Detroit Red Wings",
+      "awayTeam": "Los Angeles Kings",
+      "match": "Detroit Red Wings vs Los Angeles Kings",
+      "commenceTime": "2026-12-16T00:40:00Z",
       "bookmaker": "BetOnline.ag",
       "odds": {
-        "home": 1.69,
+        "home": 1.9,
         "draw": null,
-        "away": 2.25,
-        "selected": 2.25
+        "away": 1.97,
+        "selected": 1.97
       },
-      "estimatedProb": 58.8,
-      "edgePct": 32.3,
+      "estimatedProb": 52.4,
+      "edgePct": 3.3,
+      "riskLevel": "Medio"
+    },
+    {
+      "id": "130069486e99bdf2dc3c88b92df01ba3",
+      "sport": "Hockey",
+      "league": "NHL",
+      "homeTeam": "Minnesota Wild",
+      "awayTeam": "Toronto Maple Leafs",
+      "match": "Minnesota Wild vs Toronto Maple Leafs",
+      "commenceTime": "2026-12-16T01:10:00Z",
+      "bookmaker": "BetOnline.ag",
+      "odds": {
+        "home": 1.54,
+        "draw": null,
+        "away": 2.62,
+        "selected": 2.62
+      },
+      "estimatedProb": 64.9,
+      "edgePct": 70,
       "riskLevel": "Basso"
     },
     {
-      "id": "f270ef6ee2185e18fb06a519ce69ff22",
+      "id": "7420ee046067516712007d7236f11e93",
+      "sport": "Hockey",
+      "league": "NHL",
+      "homeTeam": "Nashville Predators",
+      "awayTeam": "Seattle Kraken",
+      "match": "Nashville Predators vs Seattle Kraken",
+      "commenceTime": "2026-12-16T01:10:00Z",
+      "bookmaker": "BetOnline.ag",
+      "odds": {
+        "home": 1.49,
+        "draw": null,
+        "away": 2.79,
+        "selected": 2.79
+      },
+      "estimatedProb": 67.1,
+      "edgePct": 87.3,
+      "riskLevel": "Basso"
+    },
+    {
+      "id": "1d03c5fc611756bac357ee659a2bf1ed",
+      "sport": "Hockey",
+      "league": "NHL",
+      "homeTeam": "St Louis Blues",
+      "awayTeam": "Winnipeg Jets",
+      "match": "St Louis Blues vs Winnipeg Jets",
+      "commenceTime": "2026-12-16T01:10:00Z",
+      "bookmaker": "Marathon Bet",
+      "odds": {
+        "home": 2.22,
+        "draw": 4.25,
+        "away": 2.73,
+        "selected": 4.25
+      },
+      "estimatedProb": 44.1,
+      "edgePct": 87.4,
+      "riskLevel": "Basso"
+    },
+    {
+      "id": "e3dbd05d08eea9108e6d86a0fc7a3846",
+      "sport": "Hockey",
+      "league": "NHL",
+      "homeTeam": "Utah Mammoth",
+      "awayTeam": "New York Islanders",
+      "match": "Utah Mammoth vs New York Islanders",
+      "commenceTime": "2026-12-16T02:10:00Z",
+      "bookmaker": "Marathon Bet",
+      "odds": {
+        "home": 2.26,
+        "draw": 4.15,
+        "away": 2.71,
+        "selected": 4.15
+      },
+      "estimatedProb": 43.3,
+      "edgePct": 79.7,
+      "riskLevel": "Basso"
+    },
+    {
+      "id": "ab53f684f620e0094dd584362b3c4f16",
       "sport": "MMA",
       "league": "UFC / MMA",
-      "homeTeam": "Natalia Silva",
-      "awayTeam": "Alexa Grasso",
-      "match": "Natalia Silva vs Alexa Grasso",
-      "commenceTime": "2027-01-01T03:00:00Z",
+      "homeTeam": "Brahyan Zurcher",
+      "awayTeam": "Damion Nelson",
+      "match": "Brahyan Zurcher vs Damion Nelson",
+      "commenceTime": "2026-12-19T01:00:00Z",
+      "bookmaker": "BetOnline.ag",
+      "odds": {
+        "home": 1.5,
+        "draw": null,
+        "away": 2.5,
+        "selected": 2.5
+      },
+      "estimatedProb": 64.4,
+      "edgePct": 60.9,
+      "riskLevel": "Basso"
+    },
+    {
+      "id": "d5a91c429c0505727fb4bd190a6aacf1",
+      "sport": "MMA",
+      "league": "UFC / MMA",
+      "homeTeam": "Charlie Cleveland",
+      "awayTeam": "Luther Egerson",
+      "match": "Charlie Cleveland vs Luther Egerson",
+      "commenceTime": "2026-12-19T01:00:00Z",
       "bookmaker": "BetOnline.ag",
       "odds": {
         "home": 1.33,
         "draw": null,
-        "away": 3.5,
-        "selected": 3.5
+        "away": 3,
+        "selected": 3
       },
-      "estimatedProb": 74.6,
-      "edgePct": 161.2,
+      "estimatedProb": 71.4,
+      "edgePct": 114.1,
       "riskLevel": "Basso"
     },
     {
-      "id": "8488c2a34f7093513d463d4b2730572e",
+      "id": "51cd0b9d4876332d9f1a64fc0a393db7",
       "sport": "MMA",
       "league": "UFC / MMA",
-      "homeTeam": "Khamzat Chimaev",
-      "awayTeam": "Paulo Henrique Costa",
-      "match": "Khamzat Chimaev vs Paulo Henrique Costa",
-      "commenceTime": "2027-01-01T03:00:00Z",
+      "homeTeam": "Roberto Hernandez",
+      "awayTeam": "Chris Mecate",
+      "match": "Roberto Hernandez vs Chris Mecate",
+      "commenceTime": "2026-12-19T01:00:00Z",
       "bookmaker": "BetOnline.ag",
       "odds": {
-        "home": 1.2,
+        "home": 4,
         "draw": null,
-        "away": 4.75,
-        "selected": 4.75
+        "away": 1.2,
+        "selected": 4
       },
-      "estimatedProb": 82.2,
-      "edgePct": 290.6,
+      "estimatedProb": 79.2,
+      "edgePct": 216.9,
       "riskLevel": "Basso"
     },
     {
-      "id": "e697d4df59aa825d85fa764db999757f",
+      "id": "4410598424f8ef02002b6d653d3762c1",
       "sport": "MMA",
       "league": "UFC / MMA",
-      "homeTeam": "Sean Strickland",
-      "awayTeam": "Khamzat Chimaev",
-      "match": "Sean Strickland vs Khamzat Chimaev",
-      "commenceTime": "2027-01-01T03:00:00Z",
+      "homeTeam": "Davi Bittencourt",
+      "awayTeam": "Mason Carzino-Hartshorn",
+      "match": "Davi Bittencourt vs Mason Carzino-Hartshorn",
+      "commenceTime": "2026-12-19T01:00:00Z",
       "bookmaker": "BetOnline.ag",
       "odds": {
-        "home": 2.75,
+        "home": 1.44,
         "draw": null,
-        "away": 1.49,
-        "selected": 2.75
+        "away": 2.6,
+        "selected": 2.6
       },
-      "estimatedProb": 66.8,
-      "edgePct": 83.7,
+      "estimatedProb": 66.3,
+      "edgePct": 72.3,
       "riskLevel": "Basso"
     },
     {
-      "id": "408347757571816aeae5ff71d1fd3849",
+      "id": "6302a775072191cd4a2d78a2407a3e2f",
       "sport": "MMA",
       "league": "UFC / MMA",
-      "homeTeam": "Max Holloway",
-      "awayTeam": "Paddy Pimblett",
-      "match": "Max Holloway vs Paddy Pimblett",
-      "commenceTime": "2027-01-01T03:00:00Z",
+      "homeTeam": "Shealor Ladd",
+      "awayTeam": "Wildemar Santos",
+      "match": "Shealor Ladd vs Wildemar Santos",
+      "commenceTime": "2026-12-19T01:00:00Z",
       "bookmaker": "BetOnline.ag",
       "odds": {
-        "home": 1.56,
+        "home": 1.4,
         "draw": null,
-        "away": 2.55,
-        "selected": 2.55
+        "away": 2.7,
+        "selected": 2.7
       },
-      "estimatedProb": 63.9,
-      "edgePct": 63,
+      "estimatedProb": 67.8,
+      "edgePct": 83.1,
       "riskLevel": "Basso"
     },
     {
-      "id": "ead94688d843f96aba0f1486ce663b61",
+      "id": "827c86031be3d3944d169edebacfaad0",
       "sport": "MMA",
       "league": "UFC / MMA",
-      "homeTeam": "Sean Strickland",
-      "awayTeam": "Nassourdine Imavov",
-      "match": "Sean Strickland vs Nassourdine Imavov",
-      "commenceTime": "2027-01-01T03:00:00Z",
+      "homeTeam": "Abdoul Abdouraguimov",
+      "awayTeam": "Andreeas Binder",
+      "match": "Abdoul Abdouraguimov vs Andreeas Binder",
+      "commenceTime": "2026-12-19T15:00:00Z",
       "bookmaker": "BetOnline.ag",
       "odds": {
-        "home": 1.8,
+        "home": 1.25,
         "draw": null,
-        "away": 2.05,
-        "selected": 2.05
+        "away": 4,
+        "selected": 4
       },
-      "estimatedProb": 54.8,
-      "edgePct": 12.4,
+      "estimatedProb": 78.5,
+      "edgePct": 213.9,
       "riskLevel": "Basso"
     },
     {
-      "id": "8ecba67676067ae49594bb3f9bc86673",
+      "id": "353de0c34dce7e940a91db61f0af7e51",
       "sport": "MMA",
       "league": "UFC / MMA",
-      "homeTeam": "Valentina Shevchenko",
-      "awayTeam": "Natalia Silva",
-      "match": "Valentina Shevchenko vs Natalia Silva",
-      "commenceTime": "2027-01-01T03:00:00Z",
+      "homeTeam": "Adam Niedzwiedz",
+      "awayTeam": "Dawid Kuczmarski",
+      "match": "Adam Niedzwiedz vs Dawid Kuczmarski",
+      "commenceTime": "2026-12-19T15:00:00Z",
       "bookmaker": "BetOnline.ag",
       "odds": {
-        "home": 1.53,
+        "home": 2.5,
         "draw": null,
-        "away": 2.65,
-        "selected": 2.65
+        "away": 1.5,
+        "selected": 2.5
       },
-      "estimatedProb": 65.3,
-      "edgePct": 73,
+      "estimatedProb": 64.4,
+      "edgePct": 60.9,
       "riskLevel": "Basso"
     },
     {
-      "id": "b08c09e345517992e3b0c5aa60469267",
+      "id": "2bb3f65eca24789d5e364c2ad650de30",
       "sport": "MMA",
       "league": "UFC / MMA",
-      "homeTeam": "Gabriel Bonfim",
-      "awayTeam": "Sean Brady",
-      "match": "Gabriel Bonfim vs Sean Brady",
-      "commenceTime": "2027-01-24T01:00:00Z",
+      "homeTeam": "Hugo Deux",
+      "awayTeam": "Adam Soldaev",
+      "match": "Hugo Deux vs Adam Soldaev",
+      "commenceTime": "2026-12-19T15:00:00Z",
       "bookmaker": "BetOnline.ag",
       "odds": {
-        "home": 1.65,
+        "home": 2.5,
         "draw": null,
-        "away": 2.32,
-        "selected": 2.32
+        "away": 1.5,
+        "selected": 2.5
       },
-      "estimatedProb": 60.2,
-      "edgePct": 39.6,
+      "estimatedProb": 64.4,
+      "edgePct": 60.9,
       "riskLevel": "Basso"
     },
     {
-      "id": "17bcd84de1b1485471a9d682cfe279ed",
+      "id": "f8d29ade3d52ee1c0cf48810f2143ba7",
       "sport": "MMA",
       "league": "UFC / MMA",
-      "homeTeam": "Carlos Prates",
-      "awayTeam": "Michael Morales",
-      "match": "Carlos Prates vs Michael Morales",
-      "commenceTime": "2027-01-31T04:30:00Z",
-      "bookmaker": "Betclic (FR)",
+      "homeTeam": "Oualy Tandia",
+      "awayTeam": "Alex Lohore",
+      "match": "Oualy Tandia vs Alex Lohore",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "bookmaker": "BetOnline.ag",
       "odds": {
-        "home": 1.48,
+        "home": 1.42,
         "draw": null,
-        "away": 2.45,
-        "selected": 2.45
+        "away": 3,
+        "selected": 3
       },
-      "estimatedProb": 64.2,
-      "edgePct": 57.3,
+      "estimatedProb": 69.9,
+      "edgePct": 109.7,
+      "riskLevel": "Basso"
+    },
+    {
+      "id": "0da7456f9ea7eeb2bfda051d083571a4",
+      "sport": "MMA",
+      "league": "UFC / MMA",
+      "homeTeam": "Artur Szpilka",
+      "awayTeam": "Tefan Vojcak",
+      "match": "Artur Szpilka vs Tefan Vojcak",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "bookmaker": "BetOnline.ag",
+      "odds": {
+        "home": 3,
+        "draw": null,
+        "away": 1.33,
+        "selected": 3
+      },
+      "estimatedProb": 71.4,
+      "edgePct": 114.1,
       "riskLevel": "Basso"
     }
   ]
