@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T07:38:55.052Z",
-  "totalEvents": 70,
+  "updatedAt": "2026-12-24T07:38:53.965Z",
+  "totalEvents": 65,
   "events": [
     {
       "id": "af77ba575e7ab544baf7f063b89d1d3c",
@@ -12,14 +12,14 @@
       "commenceTime": "2027-01-02T11:30:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 2.86,
-        "draw": 2.94,
-        "away": 2.81,
-        "selected": 2.94
+        "home": 2.82,
+        "draw": 2.97,
+        "away": 2.9,
+        "selected": 2.97
       },
-      "estimatedProb": 35.1,
-      "edgePct": 3.1,
-      "riskLevel": "Medio"
+      "estimatedProb": 35.3,
+      "edgePct": 4.7,
+      "riskLevel": "Basso"
     },
     {
       "id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
@@ -31,13 +31,13 @@
       "commenceTime": "2027-01-02T14:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 3.39,
-        "draw": 3.93,
-        "away": 2.01,
-        "selected": 3.93
+        "home": 3.44,
+        "draw": 3.94,
+        "away": 2.03,
+        "selected": 3.94
       },
       "estimatedProb": 48.9,
-      "edgePct": 92.4,
+      "edgePct": 92.8,
       "riskLevel": "Basso"
     },
     {
@@ -50,13 +50,13 @@
       "commenceTime": "2027-01-02T14:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 2.32,
-        "draw": 3.23,
-        "away": 3.27,
-        "selected": 3.27
+        "home": 2.34,
+        "draw": 3.27,
+        "away": 3.31,
+        "selected": 3.31
       },
-      "estimatedProb": 42.4,
-      "edgePct": 38.7,
+      "estimatedProb": 42.5,
+      "edgePct": 40.7,
       "riskLevel": "Basso"
     },
     {
@@ -69,13 +69,13 @@
       "commenceTime": "2027-01-02T17:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 1.37,
-        "draw": 5.8,
-        "away": 6.55,
-        "selected": 6.55
+        "home": 1.4,
+        "draw": 5.82,
+        "away": 6.47,
+        "selected": 6.47
       },
-      "estimatedProb": 71.3,
-      "edgePct": 366.8,
+      "estimatedProb": 70.7,
+      "edgePct": 357.4,
       "riskLevel": "Basso"
     },
     {
@@ -88,13 +88,13 @@
       "commenceTime": "2027-01-02T19:45:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 4.7,
-        "draw": 3.87,
-        "away": 1.72,
-        "selected": 4.7
+        "home": 4.78,
+        "draw": 3.92,
+        "away": 1.74,
+        "selected": 4.78
       },
-      "estimatedProb": 56.9,
-      "edgePct": 167.4,
+      "estimatedProb": 57,
+      "edgePct": 172.3,
       "riskLevel": "Basso"
     },
     {
@@ -108,12 +108,12 @@
       "bookmaker": "Pinnacle",
       "odds": {
         "home": 1.21,
-        "draw": 7.42,
-        "away": 10.5,
-        "selected": 10.5
+        "draw": 7.62,
+        "away": 10.91,
+        "selected": 10.91
       },
-      "estimatedProb": 80.6,
-      "edgePct": 746,
+      "estimatedProb": 81.1,
+      "edgePct": 785,
       "riskLevel": "Basso"
     },
     {
@@ -126,13 +126,13 @@
       "commenceTime": "2027-01-03T14:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 3.4,
-        "draw": 3.62,
-        "away": 2.09,
-        "selected": 3.62
+        "home": 3.44,
+        "draw": 3.7,
+        "away": 2.1,
+        "selected": 3.7
       },
-      "estimatedProb": 47,
-      "edgePct": 70.1,
+      "estimatedProb": 47.3,
+      "edgePct": 75,
       "riskLevel": "Basso"
     },
     {
@@ -145,13 +145,13 @@
       "commenceTime": "2027-01-03T14:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 1.27,
-        "draw": 6.06,
-        "away": 9.07,
-        "selected": 9.07
+        "home": 1.28,
+        "draw": 6.19,
+        "away": 9.36,
+        "selected": 9.36
       },
-      "estimatedProb": 76.3,
-      "edgePct": 592.2,
+      "estimatedProb": 76.7,
+      "edgePct": 617.6,
       "riskLevel": "Basso"
     },
     {
@@ -164,13 +164,13 @@
       "commenceTime": "2027-01-03T17:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 7.43,
-        "draw": 4.91,
-        "away": 1.4,
-        "selected": 7.43
+        "home": 7.62,
+        "draw": 5,
+        "away": 1.41,
+        "selected": 7.62
       },
-      "estimatedProb": 69.9,
-      "edgePct": 419.3,
+      "estimatedProb": 70.2,
+      "edgePct": 435,
       "riskLevel": "Basso"
     },
     {
@@ -183,13 +183,13 @@
       "commenceTime": "2027-01-03T19:45:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 3.89,
-        "draw": 3.34,
-        "away": 2.03,
-        "selected": 3.89
+        "home": 3.9,
+        "draw": 3.37,
+        "away": 2.07,
+        "selected": 3.9
       },
-      "estimatedProb": 48.4,
-      "edgePct": 88.1,
+      "estimatedProb": 48,
+      "edgePct": 87.3,
       "riskLevel": "Basso"
     },
     {
@@ -202,13 +202,13 @@
       "commenceTime": "2026-12-26T12:30:00Z",
       "bookmaker": "Winamax (DE)",
       "odds": {
-        "home": 2.15,
+        "home": 2.1,
         "draw": 3.45,
-        "away": 3.1,
+        "away": 3.15,
         "selected": 3.45
       },
-      "estimatedProb": 44.5,
-      "edgePct": 53.4,
+      "estimatedProb": 45.3,
+      "edgePct": 56.2,
       "riskLevel": "Basso"
     },
     {
@@ -241,12 +241,12 @@
       "bookmaker": "Winamax (DE)",
       "odds": {
         "home": 4.3,
-        "draw": 4.2,
+        "draw": 4.3,
         "away": 1.64,
         "selected": 4.3
       },
-      "estimatedProb": 58.1,
-      "edgePct": 150,
+      "estimatedProb": 58.4,
+      "edgePct": 151.2,
       "riskLevel": "Basso"
     },
     {
@@ -259,13 +259,13 @@
       "commenceTime": "2026-12-26T15:00:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 3.7,
+        "home": 3.78,
         "draw": 3.53,
-        "away": 1.83,
-        "selected": 3.7
+        "away": 1.81,
+        "selected": 3.78
       },
-      "estimatedProb": 51.2,
-      "edgePct": 89.3,
+      "estimatedProb": 51.7,
+      "edgePct": 95.5,
       "riskLevel": "Basso"
     },
     {
@@ -278,13 +278,13 @@
       "commenceTime": "2026-12-26T15:00:00Z",
       "bookmaker": "Winamax (FR)",
       "odds": {
-        "home": 1.8,
+        "home": 1.82,
         "draw": 3.4,
-        "away": 4.2,
-        "selected": 4.2
+        "away": 4.1,
+        "selected": 4.1
       },
-      "estimatedProb": 52.6,
-      "edgePct": 120.9,
+      "estimatedProb": 52,
+      "edgePct": 113.4,
       "riskLevel": "Basso"
     },
     {
@@ -297,13 +297,13 @@
       "commenceTime": "2026-12-26T17:30:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 6.01,
-        "draw": 4.59,
-        "away": 1.54,
-        "selected": 6.01
+        "home": 5.8,
+        "draw": 4.53,
+        "away": 1.56,
+        "selected": 5.8
       },
-      "estimatedProb": 64.7,
-      "edgePct": 288.9,
+      "estimatedProb": 63.8,
+      "edgePct": 270.3,
       "riskLevel": "Basso"
     },
     {
@@ -316,13 +316,13 @@
       "commenceTime": "2026-12-26T20:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 3.92,
+        "home": 3.82,
         "draw": 4.18,
-        "away": 1.86,
+        "away": 1.88,
         "selected": 4.18
       },
-      "estimatedProb": 53.7,
-      "edgePct": 124.3,
+      "estimatedProb": 53,
+      "edgePct": 121.7,
       "riskLevel": "Basso"
     },
     {
@@ -335,13 +335,13 @@
       "commenceTime": "2026-12-27T14:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 4.83,
-        "draw": 4.54,
+        "home": 4.8,
+        "draw": 4.51,
         "away": 1.65,
-        "selected": 4.83
+        "selected": 4.8
       },
-      "estimatedProb": 60.4,
-      "edgePct": 191.8,
+      "estimatedProb": 60.2,
+      "edgePct": 189.2,
       "riskLevel": "Basso"
     },
     {
@@ -354,13 +354,13 @@
       "commenceTime": "2026-12-27T16:30:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 2.11,
-        "draw": 3.89,
-        "away": 3.32,
-        "selected": 3.89
+        "home": 2.04,
+        "draw": 3.8,
+        "away": 3.58,
+        "selected": 3.8
       },
-      "estimatedProb": 47.3,
-      "edgePct": 84,
+      "estimatedProb": 48.9,
+      "edgePct": 85.8,
       "riskLevel": "Basso"
     },
     {
@@ -373,13 +373,13 @@
       "commenceTime": "2026-12-27T19:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 6.96,
-        "draw": 4.87,
-        "away": 1.46,
-        "selected": 6.96
+        "home": 7.15,
+        "draw": 4.92,
+        "away": 1.44,
+        "selected": 7.15
       },
-      "estimatedProb": 68.2,
-      "edgePct": 374.9,
+      "estimatedProb": 68.9,
+      "edgePct": 392.9,
       "riskLevel": "Basso"
     },
     {
@@ -507,12 +507,12 @@
       "bookmaker": "Winamax (DE)",
       "odds": {
         "home": 1.08,
-        "draw": 11.5,
+        "draw": 12,
         "away": 15,
         "selected": 15
       },
-      "estimatedProb": 88.3,
-      "edgePct": 1225.1,
+      "estimatedProb": 88.6,
+      "edgePct": 1229.6,
       "riskLevel": "Basso"
     },
     {
@@ -525,13 +525,13 @@
       "commenceTime": "2027-01-19T20:00:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 1.12,
-        "draw": 9.22,
-        "away": 19.1,
-        "selected": 19.1
+        "home": 1.13,
+        "draw": 8.73,
+        "away": 17.52,
+        "selected": 17.52
       },
-      "estimatedProb": 87.3,
-      "edgePct": 1567,
+      "estimatedProb": 86.3,
+      "edgePct": 1411.4,
       "riskLevel": "Basso"
     },
     {
@@ -563,203 +563,108 @@
       "commenceTime": "2027-01-20T17:45:00Z",
       "bookmaker": "Pinnacle",
       "odds": {
-        "home": 2.29,
-        "draw": 3.57,
-        "away": 2.92,
-        "selected": 3.57
+        "home": 2.31,
+        "draw": 3.61,
+        "away": 2.95,
+        "selected": 3.61
       },
       "estimatedProb": 42.5,
-      "edgePct": 51.6,
+      "edgePct": 53.5,
       "riskLevel": "Basso"
     },
     {
-      "id": "27f9cdb61e3a6efa81053e42f017fbf4",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Detroit Pistons",
-      "match": "Atlanta Hawks vs Detroit Pistons",
-      "commenceTime": "2026-12-24T00:10:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 1.83,
-        "draw": null,
-        "away": 2.1,
-        "selected": 2.1
-      },
-      "estimatedProb": 55,
-      "edgePct": 15.6,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "338167cb668384462a7a143b13009b8f",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Orlando Magic",
-      "awayTeam": "Charlotte Hornets",
-      "match": "Orlando Magic vs Charlotte Hornets",
-      "commenceTime": "2026-12-24T00:10:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 1.7,
-        "draw": null,
-        "away": 2.38,
-        "selected": 2.38
-      },
-      "estimatedProb": 60.1,
-      "edgePct": 43,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "eb98535bebbe883e46240dc1f45a5edb",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "Cleveland Cavaliers",
-      "match": "Washington Wizards vs Cleveland Cavaliers",
-      "commenceTime": "2026-12-24T00:10:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 3.55,
-        "draw": null,
-        "away": 1.37,
-        "selected": 3.55
-      },
-      "estimatedProb": 74.3,
-      "edgePct": 163.8,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "69f628aec5d6e8c8d01f3ed078188c6e",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "Portland Trail Blazers",
-      "match": "Boston Celtics vs Portland Trail Blazers",
-      "commenceTime": "2026-12-24T00:40:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 1.27,
-        "draw": null,
-        "away": 4.5,
-        "selected": 4.5
-      },
-      "estimatedProb": 80.3,
-      "edgePct": 261.5,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "b1e9a52f3e419403923222a22a6927ad",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Brooklyn Nets",
-      "awayTeam": "San Antonio Spurs",
-      "match": "Brooklyn Nets vs San Antonio Spurs",
-      "commenceTime": "2026-12-24T00:40:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 5.6,
-        "draw": null,
-        "away": 1.2,
-        "selected": 5.6
-      },
-      "estimatedProb": 84.8,
-      "edgePct": 375,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "affeb76a197c29ca2f630ff87615cc1b",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Miami Heat",
-      "awayTeam": "Chicago Bulls",
-      "match": "Miami Heat vs Chicago Bulls",
-      "commenceTime": "2026-12-24T00:40:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 1.32,
-        "draw": null,
-        "away": 3.9,
-        "selected": 3.9
-      },
-      "estimatedProb": 77,
-      "edgePct": 200.1,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "f280078e36ae003a2ac61fc8b38f3855",
-      "sport": "Basket",
-      "league": "NBA",
-      "homeTeam": "Philadelphia 76ers",
-      "awayTeam": "Houston Rockets",
-      "match": "Philadelphia 76ers vs Houston Rockets",
-      "commenceTime": "2026-12-24T00:40:00Z",
-      "bookmaker": "Betfair",
-      "odds": {
-        "home": 3.2,
-        "draw": null,
-        "away": 1.43,
-        "selected": 3.2
-      },
-      "estimatedProb": 71.2,
-      "edgePct": 127.8,
-      "riskLevel": "Basso"
-    },
-    {
-      "id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+      "id": "a6555e8b7252dfb32f1817fc8c59ad83",
       "sport": "Basket",
       "league": "NBA",
       "homeTeam": "New York Knicks",
-      "awayTeam": "Utah Jazz",
-      "match": "New York Knicks vs Utah Jazz",
-      "commenceTime": "2026-12-24T00:40:00Z",
-      "bookmaker": "Betfair",
+      "awayTeam": "San Antonio Spurs",
+      "match": "New York Knicks vs San Antonio Spurs",
+      "commenceTime": "2026-12-25T17:00:00Z",
+      "bookmaker": "Unibet (SE)",
       "odds": {
-        "home": 1.36,
+        "home": 2.4,
         "draw": null,
-        "away": 3.65,
-        "selected": 3.65
+        "away": 1.6,
+        "selected": 2.4
       },
-      "estimatedProb": 75,
-      "edgePct": 173.9,
+      "estimatedProb": 61.8,
+      "edgePct": 48.3,
       "riskLevel": "Basso"
     },
     {
-      "id": "f566c9b3cf70295263ff224411c34bfb",
+      "id": "d60e7fc0690e4dff121a086395e24de4",
       "sport": "Basket",
       "league": "NBA",
-      "homeTeam": "Memphis Grizzlies",
-      "awayTeam": "Toronto Raptors",
-      "match": "Memphis Grizzlies vs Toronto Raptors",
-      "commenceTime": "2026-12-24T01:10:00Z",
-      "bookmaker": "Betfair",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Miami Heat",
+      "match": "Boston Celtics vs Miami Heat",
+      "commenceTime": "2026-12-25T19:30:00Z",
+      "bookmaker": "Unibet (SE)",
       "odds": {
-        "home": 1.44,
+        "home": 1.41,
         "draw": null,
-        "away": 3.15,
-        "selected": 3.15
+        "away": 3,
+        "selected": 3
       },
-      "estimatedProb": 70.7,
-      "edgePct": 122.7,
+      "estimatedProb": 70.1,
+      "edgePct": 110.2,
       "riskLevel": "Basso"
     },
     {
-      "id": "a215e7359254ae74596ad8c6867202ab",
+      "id": "dfd908bad3a3bfcae9e08bf128273b18",
       "sport": "Basket",
       "league": "NBA",
-      "homeTeam": "Milwaukee Bucks",
-      "awayTeam": "Minnesota Timberwolves",
-      "match": "Milwaukee Bucks vs Minnesota Timberwolves",
-      "commenceTime": "2026-12-24T01:10:00Z",
-      "bookmaker": "Betfair",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Philadelphia 76ers",
+      "match": "Los Angeles Lakers vs Philadelphia 76ers",
+      "commenceTime": "2026-12-25T22:00:00Z",
+      "bookmaker": "Unibet (SE)",
       "odds": {
-        "home": 5,
+        "home": 1.6,
         "draw": null,
-        "away": 1.24,
-        "selected": 5
+        "away": 2.4,
+        "selected": 2.4
       },
-      "estimatedProb": 82.5,
-      "edgePct": 312.7,
+      "estimatedProb": 61.8,
+      "edgePct": 48.3,
+      "riskLevel": "Basso"
+    },
+    {
+      "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+      "sport": "Basket",
+      "league": "NBA",
+      "homeTeam": "Minnesota Timberwolves",
+      "awayTeam": "Oklahoma City Thunder",
+      "match": "Minnesota Timberwolves vs Oklahoma City Thunder",
+      "commenceTime": "2026-12-26T01:00:00Z",
+      "bookmaker": "Unibet (SE)",
+      "odds": {
+        "home": 1.6,
+        "draw": null,
+        "away": 2.4,
+        "selected": 2.4
+      },
+      "estimatedProb": 61.8,
+      "edgePct": 48.3,
+      "riskLevel": "Basso"
+    },
+    {
+      "id": "85a2379bc49135f2759709e55af0c4c6",
+      "sport": "Basket",
+      "league": "NBA",
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Denver Nuggets",
+      "match": "Golden State Warriors vs Denver Nuggets",
+      "commenceTime": "2026-12-26T03:30:00Z",
+      "bookmaker": "Unibet (SE)",
+      "odds": {
+        "home": 2.23,
+        "draw": null,
+        "away": 1.68,
+        "selected": 2.23
+      },
+      "estimatedProb": 58.7,
+      "edgePct": 31,
       "riskLevel": "Basso"
     },
     {
@@ -772,13 +677,13 @@
       "commenceTime": "2026-12-25T01:15:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 3.7,
+        "home": 3.6,
         "draw": null,
-        "away": 1.23,
-        "selected": 3.7
+        "away": 1.25,
+        "selected": 3.6
       },
-      "estimatedProb": 77.3,
-      "edgePct": 186,
+      "estimatedProb": 76.5,
+      "edgePct": 175.2,
       "riskLevel": "Basso"
     },
     {
@@ -829,13 +734,13 @@
       "commenceTime": "2026-12-26T01:15:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 1.48,
+        "home": 1.45,
         "draw": null,
-        "away": 2.5,
-        "selected": 2.5
+        "away": 2.55,
+        "selected": 2.55
       },
-      "estimatedProb": 64.7,
-      "edgePct": 61.7,
+      "estimatedProb": 65.7,
+      "edgePct": 67.4,
       "riskLevel": "Basso"
     },
     {
@@ -848,13 +753,13 @@
       "commenceTime": "2026-12-26T21:30:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 3.25,
+        "home": 3.5,
         "draw": null,
-        "away": 1.3,
-        "selected": 3.25
+        "away": 1.25,
+        "selected": 3.5
       },
-      "estimatedProb": 73.6,
-      "edgePct": 139.1,
+      "estimatedProb": 75.9,
+      "edgePct": 165.6,
       "riskLevel": "Basso"
     },
     {
@@ -886,13 +791,13 @@
       "commenceTime": "2026-12-27T18:00:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 1.35,
+        "home": 1.32,
         "draw": null,
-        "away": 3,
-        "selected": 3
+        "away": 3.05,
+        "selected": 3.05
       },
-      "estimatedProb": 71,
-      "edgePct": 113.1,
+      "estimatedProb": 71.9,
+      "edgePct": 119.3,
       "riskLevel": "Basso"
     },
     {
@@ -924,13 +829,13 @@
       "commenceTime": "2026-12-27T18:00:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 1.62,
+        "home": 1.55,
         "draw": null,
-        "away": 2.15,
-        "selected": 2.15
+        "away": 2.25,
+        "selected": 2.25
       },
-      "estimatedProb": 58.7,
-      "edgePct": 26.3,
+      "estimatedProb": 61,
+      "edgePct": 37.2,
       "riskLevel": "Basso"
     },
     {
@@ -981,13 +886,13 @@
       "commenceTime": "2026-12-27T00:00:00Z",
       "bookmaker": "Unibet (FR)",
       "odds": {
-        "home": 2.2,
-        "draw": 3.75,
-        "away": 2.4,
-        "selected": 3.75
+        "home": 2.15,
+        "draw": 3.65,
+        "away": 2.5,
+        "selected": 3.65
       },
-      "estimatedProb": 41.1,
-      "edgePct": 54.3,
+      "estimatedProb": 42.1,
+      "edgePct": 53.5,
       "riskLevel": "Basso"
     },
     {
@@ -1000,13 +905,13 @@
       "commenceTime": "2026-12-27T00:00:00Z",
       "bookmaker": "LeoVegas (SE)",
       "odds": {
-        "home": 3.05,
-        "draw": 4.4,
-        "away": 2.12,
-        "selected": 4.4
+        "home": 2.9,
+        "draw": 4.3,
+        "away": 2.2,
+        "selected": 4.3
       },
-      "estimatedProb": 47.3,
-      "edgePct": 108.2,
+      "estimatedProb": 45.4,
+      "edgePct": 95.1,
       "riskLevel": "Basso"
     },
     {
@@ -1019,13 +924,13 @@
       "commenceTime": "2026-12-27T00:00:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 1.52,
+        "home": 1.53,
         "draw": 4.55,
-        "away": 4.7,
-        "selected": 4.7
+        "away": 4.6,
+        "selected": 4.6
       },
-      "estimatedProb": 62.1,
-      "edgePct": 192.1,
+      "estimatedProb": 61.7,
+      "edgePct": 183.9,
       "riskLevel": "Basso"
     },
     {
@@ -1038,13 +943,13 @@
       "commenceTime": "2026-12-27T00:00:00Z",
       "bookmaker": "LeoVegas (SE)",
       "odds": {
-        "home": 2.33,
-        "draw": 4.35,
-        "away": 2.65,
-        "selected": 4.35
+        "home": 2.14,
+        "draw": 4.3,
+        "away": 3,
+        "selected": 4.3
       },
-      "estimatedProb": 42.7,
-      "edgePct": 85.5,
+      "estimatedProb": 46.6,
+      "edgePct": 100.3,
       "riskLevel": "Basso"
     },
     {
@@ -1057,13 +962,13 @@
       "commenceTime": "2026-12-27T00:00:00Z",
       "bookmaker": "Unibet (FR)",
       "odds": {
-        "home": 1.71,
-        "draw": 4.05,
+        "home": 1.72,
+        "draw": 3.95,
         "away": 3.25,
-        "selected": 4.05
+        "selected": 3.95
       },
-      "estimatedProb": 52.9,
-      "edgePct": 114.1,
+      "estimatedProb": 52.4,
+      "edgePct": 107.1,
       "riskLevel": "Basso"
     },
     {
@@ -1076,13 +981,13 @@
       "commenceTime": "2026-12-27T00:00:00Z",
       "bookmaker": "Betclic (FR)",
       "odds": {
-        "home": 1.96,
-        "draw": 4.1,
-        "away": 3,
-        "selected": 4.1
+        "home": 1.9,
+        "draw": 4,
+        "away": 3.2,
+        "selected": 4
       },
-      "estimatedProb": 48.3,
-      "edgePct": 98.1,
+      "estimatedProb": 49.8,
+      "edgePct": 99.2,
       "riskLevel": "Basso"
     },
     {
@@ -1095,13 +1000,13 @@
       "commenceTime": "2026-12-27T01:00:00Z",
       "bookmaker": "LeoVegas (SE)",
       "odds": {
-        "home": 1.83,
-        "draw": 4.6,
-        "away": 3.7,
-        "selected": 4.6
+        "home": 1.85,
+        "draw": 4.5,
+        "away": 3.75,
+        "selected": 4.5
       },
-      "estimatedProb": 54.4,
-      "edgePct": 150.4,
+      "estimatedProb": 54.1,
+      "edgePct": 143.4,
       "riskLevel": "Basso"
     },
     {
@@ -1114,13 +1019,13 @@
       "commenceTime": "2026-12-27T03:00:00Z",
       "bookmaker": "LeoVegas (SE)",
       "odds": {
-        "home": 2.04,
-        "draw": 4.5,
-        "away": 3.15,
-        "selected": 4.5
+        "home": 2.02,
+        "draw": 4.4,
+        "away": 3.25,
+        "selected": 4.4
       },
-      "estimatedProb": 49,
-      "edgePct": 120.6,
+      "estimatedProb": 49.5,
+      "edgePct": 117.8,
       "riskLevel": "Basso"
     },
     {
